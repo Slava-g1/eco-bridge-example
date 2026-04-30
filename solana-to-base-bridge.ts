@@ -23,8 +23,8 @@ const SOLANA_CHAIN_ID = 1399811149;
 const BASE_CHAIN_ID = 8453;
 const USDC_SOLANA = new PublicKey("EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v");
 const USDC_BASE = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913";
-const ECO_QUOTE_API = "https://quotes.eco.com/api/v3/quotes/single";
-const ECO_STATUS_API = "https://quotes.eco.com/api/v3/intents/intentStatus";
+const ECO_QUOTE_API = "https://api.eco.com/api/v3/quotes/single";
+const ECO_STATUS_API = "https://api.eco.com/api/v3/intents/intentStatus";
 
 // ---------------------------------------------------------------------------
 // Full Portal IDL (needed for BorshCoder + Program)
